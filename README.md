@@ -22,4 +22,4 @@ We do not know why this error occurred. Before this participant's first session,
 
 Overview of all stimulus images in Experiments 1 and 2. The individual stimulus images are not included in this repository because of permission. The original images from Proklova et al. (2016) are available from those authors upon request.
 
-- Proklova, D., Kaiser, D. & Peelen, M. V. (2016). Disentangling representations of object shape and object category in human visual cortex: The animate–inanimate distinction. Journal of Cognitive Neuroscience, 28, 680–692.
+- Proklova, D., Kaiser, D. & Peelen, M. V. (2016). Disentangling representations of object shape and object category in human visual cortex: The animate-inanimate distinction. Journal of Cognitive Neuroscience, 28, 680–692.
